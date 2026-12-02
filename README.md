@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/74BankerAlgorithm` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppBankerAlgorithm`](https://github.com/YuZhangWang/CppBankerAlgorithm) |
-| 配套博客 | [银行家算法](https://yuzhang.wang/project-cpp-banker-algorithm/) |
+| 配套博客 | [银行家算法](https://yuzhang.wang/176-cpp-banker-algorithm/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ struct Available  // 可利用的资源量
 
 ## 相关文章
 
-- 博客文章：[银行家算法](https://yuzhang.wang/project-cpp-banker-algorithm/)
+- 博客文章：[银行家算法](https://yuzhang.wang/176-cpp-banker-algorithm/)
 - GitHub 仓库：[CppBankerAlgorithm](https://github.com/YuZhangWang/CppBankerAlgorithm)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
